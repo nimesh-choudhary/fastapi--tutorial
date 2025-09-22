@@ -1,0 +1,10 @@
+# Ignore Python virtual environment
+fastapienv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore VS Code settings
+.vscode/
